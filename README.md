@@ -12,12 +12,6 @@ I build structured, maintainable software with a strong foundation in **Java**, 
 - Building desktop interfaces with **Java Swing**, including custom-drawn UI components (`Graphics2D`) and modern theming (**FlatLaf**).
 - Applying SOLID-oriented practices such as interface-driven design, constructor dependency injection, and custom domain exceptions.
 
-### Data Structures & Algorithms (From Scratch)
-- Implementing custom linear and non-linear structures without relying on built-in collections:
-  - **Linear:** Singly & doubly linked lists, stacks, FIFO queues, and priority queues.
-  - **Trees & Graphs:** Balanced **AVL binary trees** (rotations & traversals) and **graphs** with adjacency lists and **Dijkstra's shortest-path algorithm**.
-- Solving algorithmic problems with recursion, sorting/filtering pipelines, and structured data analysis.
-
 ### Networking, Concurrency & Security Basics
 - Developing **TCP client–server** architectures (`Socket` / `ServerSocket`) using JSON-based communication protocols.
 - Handling multi-threaded servers, concurrent client sessions, thread synchronization (producer–consumer patterns), and real-time push notifications (**Observer/Subject**).
