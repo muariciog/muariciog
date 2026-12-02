@@ -1,4 +1,4 @@
-# Hi, I'm Edward Mauricio Guatibonza Suarez 👋
+# Hi, I'm Mauricio Guatibonza 👋
 
 Systems Engineering student at **UPTC**. I build well-structured **Java** applications and implement my own data structures from scratch — from Swing desktop apps to multi-threaded TCP client–server systems.
 
